@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://github.com/RobinBeraud/hermes-skills/stargazers"><img src="https://img.shields.io/github/stars/RobinBeraud/hermes-skills?style=flat-square" alt="Stars"></a>
   <a href="https://dev.to/robinberaud"><img src="https://img.shields.io/badge/Dev.to-articles-0a0a0a?style=flat-square&logo=devdotto" alt="Dev.to"></a>
-  <img src="https://img.shields.io/badge/skills-111-blue?style=flat-square" alt="Skills count">
+  <img src="https://img.shields.io/badge/skills-112-blue?style=flat-square" alt="Skills count">
   <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License">
 </p>
 
@@ -39,6 +39,7 @@ Skills are Markdown files that give Hermes contextual knowledge and reusable cod
 | Skill | Description | Added |
 |-------|-------------|-------|
 <!-- LATEST -->
+| [script-timing-check](content-creation/script-timing-check/SKILL.md) | Estimate how long a video, Reel, Short or podcast script takes to say out loud, compare it to a target length, and flag sentences too long t | 2026-11-30 |
 | [alt-text-audit](content-creation/alt-text-audit/SKILL.md) | Finds images with missing or poor alt text in Markdown or HTML posts, then writes clear, useful alt text for each one. Use before publishing | 2026-11-29 |
 | [linkedin-post-reviewer](content-creation/linkedin-post-reviewer/SKILL.md) | Reviews a LinkedIn (or similar) post draft for hook, layout, readability, link and hashtag use and call to action, using countable checks pl | 2026-11-28 |
 | [newsletter-subject-tester](marketing/newsletter-subject-tester/SKILL.md) | Generate several honest subject-line options for a newsletter issue, score them against explicit written criteria, and flag misleading or pu | 2026-11-27 |
