@@ -39,6 +39,7 @@ Skills are Markdown files that give Hermes contextual knowledge and reusable cod
 | Skill | Description | Added |
 |-------|-------------|-------|
 <!-- LATEST -->
+| [face-thumbnail](media/face-thumbnail/SKILL.md) | Article and video thumbnails with the same face every time and a big title: generated from reference photos, checked by a vision model, with fallbacks | 2026-12-01 |
 | [voice-consistency-check](content-creation/voice-consistency-check/SKILL.md) | Compare a new draft (post, caption, newsletter) to your own past writing and flag where the tone drifts, plus any phrases you never want to  | 2026-12-01 |
 | [script-timing-check](content-creation/script-timing-check/SKILL.md) | Estimate how long a video, Reel, Short or podcast script takes to say out loud, compare it to a target length, and flag sentences too long t | 2026-11-30 |
 | [alt-text-audit](content-creation/alt-text-audit/SKILL.md) | Finds images with missing or poor alt text in Markdown or HTML posts, then writes clear, useful alt text for each one. Use before publishing | 2026-11-29 |
@@ -101,6 +102,7 @@ Twenty roles for your Hermes agent, each with documented use cases and, for 13 o
 ### 🎨 Media
 | Skill | Description | Requires |
 |-------|-------------|----------|
+| [Face Thumbnail](media/face-thumbnail/SKILL.md) | 1200x675 thumbnails with your face in a scene and a three-line title; works offline from your own photo, or generates and vision-checks the photo | Pillow (PhotoGPT + OpenAI keys for generation) |
 | [Note Visual](media/note-visual/SKILL.md) | Hand-drawn style diagrams (compare, 2x2 matrix, funnel, steps) as PNG for Substack Notes / LinkedIn posts, exact text, no image model | Pillow |
 
 ### 💹 Finance
