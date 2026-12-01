@@ -2,7 +2,7 @@
 
 <p align="center">
   <h1 align="center">hermes-skills</h1>
-  <p align="center">Open-source skills library for <a href="https://github.com/NousResearch/hermes-agent">Hermes AI Agent</a> — plug-and-play integrations for finance, web, marketing and more.</p>
+  <p align="center">Open-source skills library for <a href="https://github.com/NousResearch/hermes-agent">Hermes AI Agent</a> — 110+ ready-to-use skills for SEO, content creation, DevOps, security and research, each validated in CI.</p>
 </p>
 
 <p align="center">
