@@ -113,11 +113,6 @@ Twenty roles for your Hermes agent, each with documented use cases and, for 13 o
 |-------|-------------|----------|
 | [Firecrawl](web/firecrawl/SKILL.md) | Scrape any URL to clean Markdown, web search, full-site crawl, dynamic page interaction (clicks/forms), structured JSON extraction | `FIRECRAWL_API_KEY` |
 
-### 📱 WhatsApp
-| Skill | Description | Requires |
-|-------|-------------|----------|
-| [WBizTool](whatsapp/wbiztool/SKILL.md) | Contact lookup and management — find a number by name, identify unknown numbers, stats by country | WhatsApp bridge running |
-
 ### 🔍 SEO
 | Skill | Description | Requires |
 |-------|-------------|----------|
@@ -151,19 +146,25 @@ hermes gateway restart
 Then ask Hermes naturally:
 - *"What's the current price of Apple stock?"*
 - *"Scrape https://example.com and summarize it"*
-- *"What's the number of [contact name]?"*
+- *"Scan this project for leaked secrets before I commit"*
 
 ## Contributing
 
-PRs welcome! Skills should:
+New skills, fixes, tests and "this skill no longer works" reports are all welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md) and the [skill template](docs/skill-template.md).
+
+In short, a skill should:
 - Use environment variables for all credentials (never hardcode keys)
-- Include working Python code examples
-- Follow the SKILL.md format (see any existing skill)
+- Say clearly when to use it, and what it does not do
+- Pass `python3 tools/validate_skills.py`, the same check that runs in CI
 
-## Auto-publishing
+Found a security problem? See [SECURITY.md](SECURITY.md).
 
-New skills are automatically published as Dev.to articles via GitHub Actions on each push. Follow [dev.to/YOUR_DEVTO](https://dev.to/YOUR_DEVTO) for updates.
+## How this library is maintained
+
+Part of the catalogue is drafted by a scheduled job that proposes one skill a day through a pull request. Every skill passes the validator (structure, secrets, syntax) before it is merged. Fixes and skills from people who use them in real work take priority over that job.
+
+Each new skill also gets a short write-up on [dev.to/robinberaud](https://dev.to/robinberaud).
 
 ## License
 
-MIT
+[MIT](LICENSE). The `seo/seo-suite` skill is a port of [claude-seo](https://github.com/AgricIDaniel/claude-seo) and keeps the MIT licence of its original author in its own folder.

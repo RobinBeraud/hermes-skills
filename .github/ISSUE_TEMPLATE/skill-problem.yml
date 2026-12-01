@@ -1,0 +1,22 @@
+name: A skill does not work
+description: Report a skill that fails, is out of date or gives wrong results
+labels: [bug]
+body:
+  - type: input
+    attributes:
+      label: Skill
+      description: Path of the skill, for example security/env-secrets-scanner
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Hermes Agent version
+  - type: textarea
+    attributes:
+      label: What you ran and what happened
+      description: Commands, output and error messages. Remove any secret first.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What you expected

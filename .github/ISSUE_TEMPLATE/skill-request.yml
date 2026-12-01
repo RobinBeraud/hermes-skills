@@ -1,0 +1,18 @@
+name: Skill request
+description: Suggest a skill that would be useful to Hermes Agent users
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: What should the skill do?
+      description: The task, in plain words, and who would use it.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Example
+      description: What you would ask the agent, and what you expect back.
+  - type: input
+    attributes:
+      label: Service or API involved
+      description: Leave empty if the skill needs none.
