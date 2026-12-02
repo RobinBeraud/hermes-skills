@@ -145,3 +145,6 @@ for r in results:
 - [FMP Developer Docs](https://site.financialmodelingprep.com/developer/docs)
 - Rate limit : dépend du plan souscrit
 
+## Examples
+- Sample watchlist input: [`examples/sample_watchlist.json`](examples/sample_watchlist.json)
+- Expected summary output: [`examples/expected_summary.md`](examples/expected_summary.md)
