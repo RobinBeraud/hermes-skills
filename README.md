@@ -2,15 +2,23 @@
 
 <p align="center">
   <h1 align="center">hermes-skills</h1>
-  <p align="center">Open-source skills library for <a href="https://github.com/NousResearch/hermes-agent">Hermes AI Agent</a> — plug-and-play integrations for finance, web, marketing and more.</p>
+  <p align="center">Open-source skills for <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a>. One command to install, every skill validated in CI, MIT licensed.</p>
 </p>
 
 <p align="center">
   <a href="https://github.com/RobinBeraud/hermes-skills/stargazers"><img src="https://img.shields.io/github/stars/RobinBeraud/hermes-skills?style=flat-square" alt="Stars"></a>
   <a href="https://dev.to/robinberaud"><img src="https://img.shields.io/badge/Dev.to-articles-0a0a0a?style=flat-square&logo=devdotto" alt="Dev.to"></a>
-  <img src="https://img.shields.io/badge/skills-113-blue?style=flat-square" alt="Skills count">
-  <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License">
+  <a href="https://github.com/RobinBeraud/hermes-skills/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/RobinBeraud/hermes-skills/validate.yml?branch=main&style=flat-square&label=validate" alt="CI status"></a>
+  <img src="https://img.shields.io/badge/skills-89-blue?style=flat-square" alt="Skills count">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License"></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
 </p>
+
+```bash
+hermes skills install RobinBeraud/hermes-skills/security/env-secrets-scanner
+```
+
+<p align="center"><sub>Swap the last part for any <code>category/skill</code> below. The skill count covers installable skills only: the 26 guides bundled inside <code>seo/seo-suite</code> are not counted.</sub></p>
 
 ---
 
@@ -39,7 +47,8 @@ Skills are Markdown files that give Hermes contextual knowledge and reusable cod
 | Skill | Description | Added |
 |-------|-------------|-------|
 <!-- LATEST -->
-| [face-thumbnail](media/face-thumbnail/SKILL.md) | Article and video thumbnails with the same face every time and a big title: generated from reference photos, checked by a vision model, with fallbacks | 2026-12-01 |
+| [face-thumbnail](media/face-thumbnail/SKILL.md) | Article and video thumbnails with the same face every time and a big title: generated from reference photos, checked by a vision model, with fallbacks | 2026-12-02 |
+| [readability-check](content-creation/readability-check/SKILL.md) | Measure how easy a caption, post, newsletter or script is to read, then point at the long sentences, heavy words and dense paragraphs to fix | 2026-12-02 |
 | [voice-consistency-check](content-creation/voice-consistency-check/SKILL.md) | Compare a new draft (post, caption, newsletter) to your own past writing and flag where the tone drifts, plus any phrases you never want to  | 2026-12-01 |
 | [script-timing-check](content-creation/script-timing-check/SKILL.md) | Estimate how long a video, Reel, Short or podcast script takes to say out loud, compare it to a target length, and flag sentences too long t | 2026-11-30 |
 | [alt-text-audit](content-creation/alt-text-audit/SKILL.md) | Finds images with missing or poor alt text in Markdown or HTML posts, then writes clear, useful alt text for each one. Use before publishing | 2026-11-29 |
