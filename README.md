@@ -9,7 +9,7 @@
   <a href="https://github.com/RobinBeraud/hermes-skills/stargazers"><img src="https://img.shields.io/github/stars/RobinBeraud/hermes-skills?style=flat-square" alt="Stars"></a>
   <a href="https://dev.to/robinberaud"><img src="https://img.shields.io/badge/Dev.to-articles-0a0a0a?style=flat-square&logo=devdotto" alt="Dev.to"></a>
   <a href="https://github.com/RobinBeraud/hermes-skills/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/RobinBeraud/hermes-skills/validate.yml?branch=main&style=flat-square&label=validate" alt="CI status"></a>
-  <img src="https://img.shields.io/badge/skills-88-blue?style=flat-square" alt="Skills count">
+  <img src="https://img.shields.io/badge/skills-89-blue?style=flat-square" alt="Skills count">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
 </p>
@@ -47,6 +47,7 @@ Skills are Markdown files that give Hermes contextual knowledge and reusable cod
 | Skill | Description | Added |
 |-------|-------------|-------|
 <!-- LATEST -->
+| [face-thumbnail](media/face-thumbnail/SKILL.md) | Article and video thumbnails with the same face every time and a big title: generated from reference photos, checked by a vision model, with fallbacks | 2026-12-02 |
 | [readability-check](content-creation/readability-check/SKILL.md) | Measure how easy a caption, post, newsletter or script is to read, then point at the long sentences, heavy words and dense paragraphs to fix | 2026-12-02 |
 | [voice-consistency-check](content-creation/voice-consistency-check/SKILL.md) | Compare a new draft (post, caption, newsletter) to your own past writing and flag where the tone drifts, plus any phrases you never want to  | 2026-12-01 |
 | [script-timing-check](content-creation/script-timing-check/SKILL.md) | Estimate how long a video, Reel, Short or podcast script takes to say out loud, compare it to a target length, and flag sentences too long t | 2026-11-30 |
@@ -110,6 +111,7 @@ Twenty roles for your Hermes agent, each with documented use cases and, for 13 o
 ### 🎨 Media
 | Skill | Description | Requires |
 |-------|-------------|----------|
+| [Face Thumbnail](media/face-thumbnail/SKILL.md) | 1200x675 thumbnails with your face in a scene and a three-line title; works offline from your own photo, or generates and vision-checks the photo | Pillow (PhotoGPT + OpenAI keys for generation) |
 | [Note Visual](media/note-visual/SKILL.md) | Hand-drawn style diagrams (compare, 2x2 matrix, funnel, steps) as PNG for Substack Notes / LinkedIn posts, exact text, no image model | Pillow |
 
 ### 💹 Finance

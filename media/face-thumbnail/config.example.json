@@ -1,0 +1,20 @@
+{
+  "brand": "example.com",
+  "colors": {
+    "vivid orange": "#ff7a1a",
+    "vivid magenta pink": "#d81b7a",
+    "vivid cobalt blue": "#0b55d9",
+    "vivid emerald green": "#0a9a5f"
+  },
+  "ai_badge": "AI",
+  "font": "",
+  "subject": "Slim face, very short brown hair, round black glasses, short trimmed beard, mid-forties, natural skin.",
+  "subject_short": "a man with short hair, round black glasses and a short beard",
+  "extra_rules": "",
+  "reference_image_urls": [],
+  "trained_model_id": "",
+  "pro_model": "nanobanana-pro",
+  "photo_bank": "",
+  "vision_model": "gpt-5.5",
+  "state_file": "~/.face_thumbnail/state.json"
+}
