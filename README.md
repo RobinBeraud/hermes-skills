@@ -2,15 +2,23 @@
 
 <p align="center">
   <h1 align="center">hermes-skills</h1>
-  <p align="center">Open-source skills library for <a href="https://github.com/NousResearch/hermes-agent">Hermes AI Agent</a> — plug-and-play integrations for finance, web, marketing and more.</p>
+  <p align="center">Open-source skills for <a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a>. One command to install, every skill validated in CI, MIT licensed.</p>
 </p>
 
 <p align="center">
   <a href="https://github.com/RobinBeraud/hermes-skills/stargazers"><img src="https://img.shields.io/github/stars/RobinBeraud/hermes-skills?style=flat-square" alt="Stars"></a>
   <a href="https://dev.to/robinberaud"><img src="https://img.shields.io/badge/Dev.to-articles-0a0a0a?style=flat-square&logo=devdotto" alt="Dev.to"></a>
+  <a href="https://github.com/RobinBeraud/hermes-skills/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/RobinBeraud/hermes-skills/validate.yml?branch=main&style=flat-square&label=validate" alt="CI status"></a>
   <img src="https://img.shields.io/badge/skills-88-blue?style=flat-square" alt="Skills count">
-  <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License"></a>
+  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
 </p>
+
+```bash
+hermes skills install RobinBeraud/hermes-skills/security/env-secrets-scanner
+```
+
+<p align="center"><sub>Swap the last part for any <code>category/skill</code> below. The skill count covers installable skills only: the 26 guides bundled inside <code>seo/seo-suite</code> are not counted.</sub></p>
 
 ---
 
