@@ -145,6 +145,22 @@ for r in results:
 - [FMP Developer Docs](https://site.financialmodelingprep.com/developer/docs)
 - Rate limit : dépend du plan souscrit
 
-## Examples
+## Exemples
 - Sample watchlist input: [`examples/sample_watchlist.json`](examples/sample_watchlist.json)
 - Expected summary output: [`examples/expected_summary.md`](examples/expected_summary.md)
+```python
+import json
+
+with open("examples/sample_watchlist.json") as f:
+    watchlist = json.load(f)
+
+print("| Ticker | P/E Ratio | Market Cap | Revenue Growth (YoY) |")
+print("|---|---|---|---|")
+for ticker in watchlist["tickers"]:
+    p = fmp("profile", symbol=ticker)[0]
+    r = fmp("ratios", symbol=ticker, period=watchlist["period"], limit=1)[0]
+    pe = f"{r['priceEarningsRatio']:.1f}"
+    mcap = f"${p['marketCap'] / 1e12:.2f}T"
+    rev_growth = f"{r.get('revenueGrowth', 0) * 100:+.1f}%"
+    print(f"| {ticker} | {pe} | {mcap} | {rev_growth} |")
+```
