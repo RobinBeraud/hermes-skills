@@ -1,0 +1,5 @@
+{
+  "tickers": ["AAPL", "MSFT", "NVDA"],
+  "metrics": ["pe_ratio", "market_cap", "revenue_growth"],
+  "period": "annual"
+}
