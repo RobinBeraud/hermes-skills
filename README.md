@@ -9,7 +9,7 @@
   <a href="https://github.com/RobinBeraud/hermes-skills/stargazers"><img src="https://img.shields.io/github/stars/RobinBeraud/hermes-skills?style=flat-square" alt="Stars"></a>
   <a href="https://dev.to/robinberaud"><img src="https://img.shields.io/badge/Dev.to-articles-0a0a0a?style=flat-square&logo=devdotto" alt="Dev.to"></a>
   <a href="https://github.com/RobinBeraud/hermes-skills/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/RobinBeraud/hermes-skills/validate.yml?branch=main&style=flat-square&label=validate" alt="CI status"></a>
-  <img src="https://img.shields.io/badge/skills-93-blue?style=flat-square" alt="Skills count">
+  <img src="https://img.shields.io/badge/skills-94-blue?style=flat-square" alt="Skills count">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
 </p>
@@ -47,6 +47,7 @@ Skills are Markdown files that give Hermes contextual knowledge and reusable cod
 | Skill | Description | Added |
 |-------|-------------|-------|
 <!-- LATEST -->
+| [hashtag-set-audit](content-creation/hashtag-set-audit/SKILL.md) | Audit the hashtags of a social media post or a saved hashtag list (duplicates, singular/plural twins, too many, too long, digits-only, unrea | 2026-12-06 |
 | [filler-word-check](content-creation/filler-word-check/SKILL.md) | Counts filler words ("um", "you know", "basically") and repeated phrases in a video or podcast transcript, then suggests which lines to re-r | 2026-12-05 |
 | [utm-link-builder](marketing/utm-link-builder/SKILL.md) | Builds consistently tagged UTM tracking links for social posts, newsletters and bio links, and audits existing links for spelling drift; use | 2026-12-04 |
 | [cta-audit](content-creation/cta-audit/SKILL.md) | Check whether a post, newsletter, video script or caption has one clear call to action, in the right place, and flag missing, competing, vag | 2026-12-03 |
