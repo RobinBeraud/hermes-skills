@@ -9,7 +9,7 @@
   <a href="https://github.com/RobinBeraud/hermes-skills/stargazers"><img src="https://img.shields.io/github/stars/RobinBeraud/hermes-skills?style=flat-square" alt="Stars"></a>
   <a href="https://dev.to/robinberaud"><img src="https://img.shields.io/badge/Dev.to-articles-0a0a0a?style=flat-square&logo=devdotto" alt="Dev.to"></a>
   <a href="https://github.com/RobinBeraud/hermes-skills/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/RobinBeraud/hermes-skills/validate.yml?branch=main&style=flat-square&label=validate" alt="CI status"></a>
-  <img src="https://img.shields.io/badge/skills-97-blue?style=flat-square" alt="Skills count">
+  <img src="https://img.shields.io/badge/skills-98-blue?style=flat-square" alt="Skills count">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
 </p>
@@ -47,6 +47,7 @@ Skills are Markdown files that give Hermes contextual knowledge and reusable cod
 | Skill | Description | Added |
 |-------|-------------|-------|
 <!-- LATEST -->
+| [audience-question-miner](content-creation/audience-question-miner/SKILL.md) | Finds the questions your audience keeps asking in comments, DMs or survey answers, groups them into themes, and turns the biggest themes int | 2026-12-10 |
 | [repeat-phrase-audit](content-creation/repeat-phrase-audit/SKILL.md) | Finds the phrases, openings and closing lines you repeat across several of your posts, scripts or newsletters, and suggests fresh alternativ | 2026-12-09 |
 | [unsourced-claim-check](content-creation/unsourced-claim-check/SKILL.md) | Scans a post, script or newsletter draft for statistics, vague authority ("studies show"), absolute words, superlatives and result promises  | 2026-12-08 |
 | [jargon-acronym-check](content-creation/jargon-acronym-check/SKILL.md) | Finds acronyms that are never explained, acronyms used before their definition, and stock buzzwords in a draft (post, newsletter, script, pi | 2026-12-07 |
