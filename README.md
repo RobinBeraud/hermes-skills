@@ -9,7 +9,7 @@
   <a href="https://github.com/RobinBeraud/hermes-skills/stargazers"><img src="https://img.shields.io/github/stars/RobinBeraud/hermes-skills?style=flat-square" alt="Stars"></a>
   <a href="https://dev.to/robinberaud"><img src="https://img.shields.io/badge/Dev.to-articles-0a0a0a?style=flat-square&logo=devdotto" alt="Dev.to"></a>
   <a href="https://github.com/RobinBeraud/hermes-skills/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/RobinBeraud/hermes-skills/validate.yml?branch=main&style=flat-square&label=validate" alt="CI status"></a>
-  <img src="https://img.shields.io/badge/skills-99-blue?style=flat-square" alt="Skills count">
+  <img src="https://img.shields.io/badge/skills-100-blue?style=flat-square" alt="Skills count">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
 </p>
@@ -47,6 +47,7 @@ Skills are Markdown files that give Hermes contextual knowledge and reusable cod
 | Skill | Description | Added |
 |-------|-------------|-------|
 <!-- LATEST -->
+| [promise-count-check](content-creation/promise-count-check/SKILL.md) | Checks that a number promised in a title or intro ("7 tips", "Top 5") matches the items actually delivered in a post, newsletter or script,  | 2026-12-12 |
 | [outdated-reference-check](content-creation/outdated-reference-check/SKILL.md) | Scans old blog posts, newsletters or scripts for wording that has gone stale (old years, "this month", "coming soon", prices, version number | 2026-12-11 |
 | [audience-question-miner](content-creation/audience-question-miner/SKILL.md) | Finds the questions your audience keeps asking in comments, DMs or survey answers, groups them into themes, and turns the biggest themes int | 2026-12-10 |
 | [repeat-phrase-audit](content-creation/repeat-phrase-audit/SKILL.md) | Finds the phrases, openings and closing lines you repeat across several of your posts, scripts or newsletters, and suggests fresh alternativ | 2026-12-09 |
