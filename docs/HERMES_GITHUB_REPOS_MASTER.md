@@ -1,6 +1,6 @@
 # Dépôts GitHub à connaître pour Hermes
 
-> **Référence, 20 novembre 2026.** Les étoiles et la date de dernière activité ont été relevées ce jour-là sur l'API GitHub : elles bougent vite, à revérifier avant de citer un chiffre.
+> **Référence, 20 novembre 2026, mise à jour le 15 décembre 2026** (Superpowers, HyperFrames, lemo-opuscar). Les étoiles ont été relevées sur l'API GitHub : elles bougent vite, à revérifier avant de citer un chiffre.
 >
 > À lire avec le [catalogue MCP / API](HERMES_TOOLS_CATALOG_MASTER.md) et le [guide du second cerveau](INSTRUCTIONS_SECOND_BRAIN_VPS_HERMES.md).
 
@@ -32,6 +32,7 @@ hermes skills install <propriétaire>/<dépôt>/<chemin-du-skill>
 
 | Dépôt | ⭐ | À quoi ça sert | Pourquoi l'avoir |
 |---|---:|---|---|
+| [obra/superpowers](https://github.com/obra/superpowers) | 338 152 | Méthode de travail en skills : brainstorming, plan, tests d'abord, revue de code | Pour que ton agent construise proprement au lieu de foncer tête baissée |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 61 647 | Skills marketing : conversion, copywriting, SEO, analytics, croissance | Une équipe marketing complète pour ton agent |
 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 31 072 | Suite SEO : 26 sous-skills et 19 sous-agents (technique, E-E-A-T, schema, GEO, local…) | Audit SEO complet de ton site, porté dans hermes-skills (`seo/seo-suite`) |
 | [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 83 906 | Agent de recherche d'emploi : scanne les offres, les note de 1 à 5 face à ton CV | Le projet d'origine, très populaire |
@@ -64,8 +65,8 @@ hermes skills install <propriétaire>/<dépôt>/<chemin-du-skill>
 |---|---:|---|---|
 | [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases) | 23 416 | Versions d'Obsidian et liste officielle des extensions et thèmes | Pour installer Obsidian et choisir ses extensions |
 | [Vinzent03/obsidian-git](https://github.com/Vinzent03/obsidian-git) | 12 305 | Synchronise un coffre Obsidian avec Git, automatiquement | Le lien entre ton Obsidian et le second cerveau de Hermes |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 87 310 | Montage vidéo par IA, en HTML, open source | Pour transformer tes contenus en vidéos |
-| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 18 975 | Boîte à outils de 99 styles de films faits en code pour Claude Code, plus les tiens : chaque style est un prompt de style prêt à l'emploi | Donner un vrai style visuel à tes vidéos, sans caméra ni logiciel de montage |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 105 796 | Montage vidéo par IA, en HTML, open source : monte tes propres images filmées ou crée une vidéo de zéro | Pour tes vidéos où tu apparais à l'écran : ton agent monte autour de ta prise de vue |
+| [lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) | 29 896 | Boîte à outils de 99 styles de films faits en code pour Claude Code, plus les tiens : chaque style est un prompt de style prêt à l'emploi | Pour tes vidéos où tu n'apparais pas à l'écran : un vrai style visuel, sans caméra ni logiciel de montage |
 
 ## 6. Pour aller plus loin
 
