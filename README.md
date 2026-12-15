@@ -9,7 +9,7 @@
   <a href="https://github.com/RobinBeraud/hermes-skills/stargazers"><img src="https://img.shields.io/github/stars/RobinBeraud/hermes-skills?style=flat-square" alt="Stars"></a>
   <a href="https://dev.to/robinberaud"><img src="https://img.shields.io/badge/Dev.to-articles-0a0a0a?style=flat-square&logo=devdotto" alt="Dev.to"></a>
   <a href="https://github.com/RobinBeraud/hermes-skills/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/RobinBeraud/hermes-skills/validate.yml?branch=main&style=flat-square&label=validate" alt="CI status"></a>
-  <img src="https://img.shields.io/badge/skills-102-blue?style=flat-square" alt="Skills count">
+  <img src="https://img.shields.io/badge/skills-103-blue?style=flat-square" alt="Skills count">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
 </p>
@@ -47,6 +47,7 @@ Skills are Markdown files that give Hermes contextual knowledge and reusable cod
 | Skill | Description | Added |
 |-------|-------------|-------|
 <!-- LATEST -->
+| [reader-focus-check](content-creation/reader-focus-check/SKILL.md) | Measures how much a draft talks about the writer (I, my, we) versus the reader (you, your) and points at paragraphs that never address the r | 2026-12-15 |
 | [quotable-line-finder](content-creation/quotable-line-finder/SKILL.md) | Find short, self-contained, quotable lines in a video transcript, subtitle file or article, then turn the best ones into quote cards, post h | 2026-12-14 |
 | [posting-cadence-check](content-creation/posting-cadence-check/SKILL.md) | Read the publish dates of your posts, videos or newsletters and show your real posting rhythm (silences, empty weeks, weekday spread) so you | 2026-12-13 |
 | [promise-count-check](content-creation/promise-count-check/SKILL.md) | Checks that a number promised in a title or intro ("7 tips", "Top 5") matches the items actually delivered in a post, newsletter or script,  | 2026-12-12 |
