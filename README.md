@@ -9,7 +9,7 @@
   <a href="https://github.com/RobinBeraud/hermes-skills/stargazers"><img src="https://img.shields.io/github/stars/RobinBeraud/hermes-skills?style=flat-square" alt="Stars"></a>
   <a href="https://dev.to/robinberaud"><img src="https://img.shields.io/badge/Dev.to-articles-0a0a0a?style=flat-square&logo=devdotto" alt="Dev.to"></a>
   <a href="https://github.com/RobinBeraud/hermes-skills/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/RobinBeraud/hermes-skills/validate.yml?branch=main&style=flat-square&label=validate" alt="CI status"></a>
-  <img src="https://img.shields.io/badge/skills-105-blue?style=flat-square" alt="Skills count">
+  <img src="https://img.shields.io/badge/skills-106-blue?style=flat-square" alt="Skills count">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
 </p>
@@ -47,6 +47,7 @@ Skills are Markdown files that give Hermes contextual knowledge and reusable cod
 | Skill | Description | Added |
 |-------|-------------|-------|
 <!-- LATEST -->
+| [heading-structure-check](content-creation/heading-structure-check/SKILL.md) | Check the headings of a blog post or article draft (Markdown) for skipped levels, several titles, vague or duplicate headings and sections t | 2026-12-18 |
 | [link-anchor-text-check](content-creation/link-anchor-text-check/SKILL.md) | Check the links in a blog post, newsletter or caption draft for vague link text like "click here", broken Markdown links, empty links, repea | 2026-12-17 |
 | [emoji-usage-audit](content-creation/emoji-usage-audit/SKILL.md) | Audit the emoji use in a batch of social posts or captions (too many, long clusters, emoji bullets, emoji-only posts) and suggest cleaner re | 2026-12-16 |
 | [reader-focus-check](content-creation/reader-focus-check/SKILL.md) | Measures how much a draft talks about the writer (I, my, we) versus the reader (you, your) and points at paragraphs that never address the r | 2026-12-15 |
