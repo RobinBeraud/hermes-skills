@@ -14,8 +14,10 @@ SKILLS = {
     'web/pipe-check': 'name: pipe-check\ndescription: Reads a | b output\nversion: 1.0\n',
     'web/literal-keep': 'name: literal-keep\ndescription: |+\n  Literal block\n  kept.\n\nversion: >-\n  2.0\n  beta\n',
     'devops/indent-digit': 'name: indent-digit\ndescription: >2-\n  Indented by\n  two.\n',
+    'web/my-references-kit': 'name: my-references-kit\ndescription: A skill, not a guide.\n',
+    'seo/seo-suite/docs/a/references/deep-guide': 'name: deep-guide\ndescription: A guide deeper down.\n',
 }
-GUIDES = ['seo/seo-suite/references/skills/seo-guide']
+GUIDES = ['seo/seo-suite/references/skills/seo-guide', 'seo/seo-suite/docs/a/references/deep-guide']
 
 
 def run(root, *flags):
@@ -61,7 +63,9 @@ class Index(unittest.TestCase):
         self.assertEqual(r[1], 'Folded first line, status: still the description and the last line.')
         self.assertEqual(r[3], '1.2.0')
         index = self.write_index()
-        self.assertEqual(self.row(index, 'literal-keep')[1:4:2], ['Literal block kept.', '2.0 beta'])
+        r = self.row(index, 'literal-keep')
+        self.assertEqual(r[1], 'Literal block kept.')
+        self.assertEqual(r[3], '2.0 beta')
         self.assertEqual(self.row(index, 'indent-digit')[1], 'Indented by two.')
 
     def test_top_level_keys_and_quoted_escapes(self):
@@ -107,7 +111,8 @@ class Index(unittest.TestCase):
     def test_guides_validated_not_indexed(self):
         index = self.write_index()
         self.assertNotIn('seo-guide', index)
-        self.assertNotIn('references', index)
+        self.assertNotIn('deep-guide', index)
+        self.assertIn('[my-references-kit](web/my-references-kit/SKILL.md)', index)
         with open(os.path.join(self.root, GUIDES[0], 'SKILL.md'), 'w', encoding='utf-8') as f:
             f.write('---\nname: wrong-name\ndescription: A guide.\n---\n')
         p = run(self.root)
@@ -117,7 +122,7 @@ class Index(unittest.TestCase):
 
     def test_deterministic_order(self):
         skills = [(f'web/{c}/skill-{c}', f'name: skill-{c}\ndescription: Same text.\n') for c in 'qwertyuiopas']
-        skills += [(f'web/{c}/dup', 'name: dup\ndescription: Same name.\n') for c in 'zx']
+        skills += [(f'web/{c}/a/b/dup', 'name: dup\ndescription: Same name.\n') for c in 'zxcvbnmlkjhg']
         out = []
         for order in (skills, skills[::-1]):
             with tempfile.TemporaryDirectory() as root:
@@ -129,6 +134,9 @@ class Index(unittest.TestCase):
         keys = [(re.match(r'\[([^\]]+)\]', r[0]).group(1), r[2]) for r in table_rows(out[0].decode('utf-8'))]
         self.assertEqual(keys, sorted(keys))
         self.assertEqual(len(keys), len(skills))
+        dups = [folder for name, folder in keys if name == 'dup']
+        self.assertEqual(len(dups), 12)
+        self.assertEqual(dups, sorted(dups), 'equal names must be ordered by folder')
 
     def test_check_index(self):
         p = run(self.root, '--check-index')
