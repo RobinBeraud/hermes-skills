@@ -186,7 +186,7 @@ New skills, fixes, tests and "this skill no longer works" reports are all welcom
 In short, a skill should:
 - Use environment variables for all credentials (never hardcode keys)
 - Say clearly when to use it, and what it does not do
-- Pass `python3 tools/validate_skills.py`, the same check that runs in CI
+- Pass `python3 tools/validate_skills.py --check-index`, the check that runs in CI (it fails if `INDEX.md` was not regenerated)
 
 Found a security problem? See [SECURITY.md](SECURITY.md).
 
