@@ -76,7 +76,7 @@ for q in income:
 ### Ratios fondamentaux
 ```python
 r = fmp("ratios", symbol="AAPL", period="annual", limit=1)[0]
-print(f"PE: {r['priceEarningsRatio']:.1f} | ROE: {r['returnOnEquity']*100:.1f}%")
+print(f"PE: {r['priceToEarningsRatio']:.1f} | ROE: {r['returnOnEquity']*100:.1f}%")
 print(f"Marge nette: {r['netProfitMargin']*100:.1f}% | Dividende: {r['dividendYield']*100:.2f}%")
 ```
 
@@ -145,3 +145,23 @@ for r in results:
 - [FMP Developer Docs](https://site.financialmodelingprep.com/developer/docs)
 - Rate limit : dépend du plan souscrit
 
+## Exemples
+- Sample watchlist input: [`examples/sample_watchlist.json`](examples/sample_watchlist.json)
+- Expected summary output: [`examples/expected_summary.md`](examples/expected_summary.md)
+```python
+import json
+
+with open("examples/sample_watchlist.json") as f:
+    watchlist = json.load(f)
+
+print("| Ticker | P/E Ratio | Market Cap | Revenue Growth (YoY) |")
+print("|---|---|---|---|")
+for ticker in watchlist["tickers"]:
+    p = fmp("profile", symbol=ticker)[0]
+    r = fmp("ratios", symbol=ticker, period=watchlist["period"], limit=1)[0]
+    growth = fmp("financial-growth", symbol=ticker, period=watchlist["period"], limit=1)[0]
+    pe = f"{r['priceToEarningsRatio']:.1f}"
+    mcap = f"${p['marketCap'] / 1e12:.2f}T"
+    rev_growth = f"{growth.get('revenueGrowth', 0) * 100:+.1f}%"
+    print(f"| {ticker} | {pe} | {mcap} | {rev_growth} |")
+```
