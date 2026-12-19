@@ -14,11 +14,25 @@ def frontmatter(text):
     m = re.match(r'---\n(.*?)\n---\n', text, re.S)
     if not m:
         return None
-    fm = {}
+    fm, block = {}, None
     for line in m.group(1).splitlines():
-        k = re.match(r'^(\s*)([A-Za-z_]+):\s*(.*?)\s*(#.*)?$', line)
-        if k and k.group(3):
-            fm[k.group(2)] = k.group(3).strip('"\'')
+        # lignes d'un bloc « > » ou « | » : plus indentées (ou vides), jointes par des espaces
+        if block and (not line or line[0] in ' \t'):
+            fm[block] = (fm[block] + ' ' + line.strip()).strip()
+            continue
+        block = None
+        # clés de premier niveau seulement : une clé indentée appartient à une sous-structure
+        k = re.match(r'^([A-Za-z_]+):\s*(.*?)\s*(#.*)?$', line)
+        if not k or not k.group(2):
+            continue
+        v = k.group(2)
+        if re.fullmatch(r'[>|]([+-]?[1-9]?|[1-9][+-])', v):
+            block = k.group(1)
+            fm[block] = ''
+        elif len(v) > 1 and v[0] == v[-1] == '"':
+            fm[k.group(1)] = v[1:-1].replace('\\"', '"')
+        else:
+            fm[k.group(1)] = v.strip('"\'')
     return fm
 
 
