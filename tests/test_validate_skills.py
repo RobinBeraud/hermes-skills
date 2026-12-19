@@ -10,7 +10,8 @@ SKILLS = {
     'seo/seo-optimizer': 'name: seo-optimizer\ndescription: >-\n  Folded first line,\n  status: still the description\n\n  and the last line.\nversion: 1.2.0\n',
     'seo/seo-suite/references/skills/seo-flow': 'name: seo-flow\ndescription: "Nested skill, says \\"FLOW\\" twice."\n',
     'devops/docker-check': 'name: docker-check\ndescription: Check a Docker host.\nrequired_credential_files:\n  - path: token.json\n    description: Nested credential note\n',
-    'web/pipe-check': 'name: pipe-check\ndescription: Reads a | b output\nstatus: tested\ntested_on: hermes 1.0\n',
+    'web/pipe-check': 'name: pipe-check\ndescription: Reads a | b output\nstatus: tested\ntested_on: hermes 1.0\n',    'web/literal-keep': 'name: literal-keep\ndescription: |+\n  Literal block\n  kept.\n\ntested_on: >-\n  hermes 1.2\n  on linux\n',
+    'devops/indent-digit': 'name: indent-digit\ndescription: >2-\n  Indented by\n  two.\n',
 }
 
 
@@ -52,6 +53,10 @@ class Index(unittest.TestCase):
         r = self.row(self.write_index(), 'seo-optimizer')
         self.assertEqual(r[1], 'Folded first line, status: still the description and the last line.')
         self.assertEqual(r[3:5], ['1.2.0', 'not set'])
+        index = self.write_index()
+        self.assertEqual(self.row(index, 'literal-keep')[1], 'Literal block kept.')
+        self.assertEqual(self.row(index, 'literal-keep')[5], 'hermes 1.2 on linux')
+        self.assertEqual(self.row(index, 'indent-digit')[1], 'Indented by two.')
 
     def test_top_level_keys_and_quoted_escapes(self):
         index = self.write_index()
