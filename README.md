@@ -43,6 +43,8 @@ Skills are Markdown files that give Hermes contextual knowledge and reusable cod
 
 ## Available Skills
 
+The full list of every skill with its description, grouped by category, is in [INDEX.md](INDEX.md).
+
 ### 🆕 Latest additions
 | Skill | Description | Added |
 |-------|-------------|-------|
