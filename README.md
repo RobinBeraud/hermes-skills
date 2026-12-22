@@ -9,7 +9,7 @@
   <a href="https://github.com/RobinBeraud/hermes-skills/stargazers"><img src="https://img.shields.io/github/stars/RobinBeraud/hermes-skills?style=flat-square" alt="Stars"></a>
   <a href="https://dev.to/robinberaud"><img src="https://img.shields.io/badge/Dev.to-articles-0a0a0a?style=flat-square&logo=devdotto" alt="Dev.to"></a>
   <a href="https://github.com/RobinBeraud/hermes-skills/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/RobinBeraud/hermes-skills/validate.yml?branch=main&style=flat-square&label=validate" alt="CI status"></a>
-  <img src="https://img.shields.io/badge/skills-109-blue?style=flat-square" alt="Skills count">
+  <img src="https://img.shields.io/badge/skills-110-blue?style=flat-square" alt="Skills count">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
 </p>
@@ -47,6 +47,7 @@ Skills are Markdown files that give Hermes contextual knowledge and reusable cod
 | Skill | Description | Added |
 |-------|-------------|-------|
 <!-- LATEST -->
+| [hedging-language-check](content-creation/hedging-language-check/SKILL.md) | Scan a draft (blog post, newsletter, caption, video script) for hedging words and self-doubt such as "I think", "maybe", "kind of", "just",  | 2026-12-22 |
 | [paragraph-rhythm-check](content-creation/paragraph-rhythm-check/SKILL.md) | Check a draft (blog post, newsletter, script, long caption) for walls of text, runs of same-length sentences and strings of one-line paragra | 2026-12-21 |
 | [stock-phrase-check](content-creation/stock-phrase-check/SKILL.md) | Scan a draft (blog post, newsletter, caption, video script) for stock phrases, hype words and empty transitions such as "in today's fast-pac | 2026-12-20 |
 | [talk-time-balance](content-creation/talk-time-balance/SKILL.md) | Measure who talks how much in a labelled interview, podcast or webinar transcript (word share, turns, questions, longest monologue) and flag | 2026-12-19 |
