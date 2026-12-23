@@ -12,11 +12,13 @@ Every kind of contribution is welcome: a new skill, a fix to an existing one, a 
 4. **Check your work locally:**
 
    ```bash
-   python3 tools/validate_skills.py
+   python3 tools/validate_skills.py --write-index
    python3 -m unittest discover -s tests -v
    ```
 
-5. **Open a pull request.** One skill per pull request is easiest to review. The same two commands run in CI.
+   The first command also regenerates `INDEX.md`: commit it with your skill, because CI checks that it is up to date.
+
+5. **Open a pull request.** One skill per pull request is easiest to review. CI runs the same checks, with `--check-index` instead of `--write-index`, so it fails if `INDEX.md` was not regenerated.
 
 ## What a good skill looks like
 
