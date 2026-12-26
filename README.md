@@ -9,7 +9,7 @@
   <a href="https://github.com/RobinBeraud/hermes-skills/stargazers"><img src="https://img.shields.io/github/stars/RobinBeraud/hermes-skills?style=flat-square" alt="Stars"></a>
   <a href="https://dev.to/robinberaud"><img src="https://img.shields.io/badge/Dev.to-articles-0a0a0a?style=flat-square&logo=devdotto" alt="Dev.to"></a>
   <a href="https://github.com/RobinBeraud/hermes-skills/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/RobinBeraud/hermes-skills/validate.yml?branch=main&style=flat-square&label=validate" alt="CI status"></a>
-  <img src="https://img.shields.io/badge/skills-113-blue?style=flat-square" alt="Skills count">
+  <img src="https://img.shields.io/badge/skills-114-blue?style=flat-square" alt="Skills count">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
 </p>
@@ -47,6 +47,7 @@ Skills are Markdown files that give Hermes contextual knowledge and reusable cod
 | Skill | Description | Added |
 |-------|-------------|-------|
 <!-- LATEST -->
+| [number-format-check](content-creation/number-format-check/SKILL.md) | Scan a draft (post, newsletter, script, caption) for inconsistent number formats such as 1,500 vs 1500, 3.5 vs 3,5, 50% vs 50 percent, $20 v | 2026-12-26 |
 | [spelling-consistency-check](content-creation/spelling-consistency-check/SKILL.md) | Scan a draft (blog post, newsletter, caption, script) for small inconsistencies such as doubled words, mixed US/UK spelling, one term writte | 2026-12-25 |
 | [passive-voice-check](content-creation/passive-voice-check/SKILL.md) | Find passive-voice sentences ("the video was filmed", "mistakes were made") in a draft, show which ones hide who did the action, and help re | 2026-12-24 |
 | [sentence-opener-check](content-creation/sentence-opener-check/SKILL.md) | Check a draft (post, newsletter, script, caption) for sentences or paragraphs that keep starting with the same word ("I... I... I...", "Then | 2026-12-23 |
