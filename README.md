@@ -9,7 +9,7 @@
   <a href="https://github.com/RobinBeraud/hermes-skills/stargazers"><img src="https://img.shields.io/github/stars/RobinBeraud/hermes-skills?style=flat-square" alt="Stars"></a>
   <a href="https://dev.to/robinberaud"><img src="https://img.shields.io/badge/Dev.to-articles-0a0a0a?style=flat-square&logo=devdotto" alt="Dev.to"></a>
   <a href="https://github.com/RobinBeraud/hermes-skills/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/RobinBeraud/hermes-skills/validate.yml?branch=main&style=flat-square&label=validate" alt="CI status"></a>
-  <img src="https://img.shields.io/badge/skills-116-blue?style=flat-square" alt="Skills count">
+  <img src="https://img.shields.io/badge/skills-117-blue?style=flat-square" alt="Skills count">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome"></a>
 </p>
@@ -47,6 +47,7 @@ Skills are Markdown files that give Hermes contextual knowledge and reusable cod
 | Skill | Description | Added |
 |-------|-------------|-------|
 <!-- LATEST -->
+| [vague-quantity-check](content-creation/vague-quantity-check/SKILL.md) | Find vague amounts, sizes, time words and unmeasured results ("a lot of", "huge", "recently", "much better") in a draft and help the author  | 2026-12-29 |
 | [emphasis-overuse-check](content-creation/emphasis-overuse-check/SKILL.md) | Count exclamation marks, ALL-CAPS words, bold spans and stacked punctuation (!!!, ?!) in a draft and help the author keep emphasis only wher | 2026-12-28 |
 | [duplicate-topic-check](content-creation/duplicate-topic-check/SKILL.md) | Compare a list of new content ideas against your past post, video or newsletter titles and flag ideas that repeat something you already publ | 2026-12-27 |
 | [number-format-check](content-creation/number-format-check/SKILL.md) | Scan a draft (post, newsletter, script, caption) for inconsistent number formats such as 1,500 vs 1500, 3.5 vs 3,5, 50% vs 50 percent, $20 v | 2026-12-26 |
